@@ -1,41 +1,154 @@
-[![Cromite 官方最新版](https://img.shields.io/github/v/release/uazo/cromite)](https://github.com/uazo/cromite/releases/latest)
-[![官方构建状态](https://github.com/uazo/cromite/actions/workflows/build_cromite.yaml/badge.svg)](https://github.com/uazo/cromite/actions/workflows/build_cromite.yaml)
-[![GitHub 星标](https://img.shields.io/github/stars/uazo/cromite?style=social)](https://github.com/uazo/cromite)
+# KCromite
 
-<a href="https://www.cromite.org">
-  <img title="Cromite——重新掌控你的浏览器" src="https://www.cromite.org/app_icon.png" width="96" alt="Cromite 图标" />
+基于 Cromite 的中文本地化版本。
+
+KCromite 使用 Chromium 内核，并以 Cromite 作为主要基础项目，在保留原有隐私保护、安全优化和浏览体验的基础上，进行简体中文汉化和本地化维护。
+
+
+## 技术来源
+
+感谢以下开源项目提供技术基础：
+
+- Chromium —— 提供浏览器核心内核和 Web 标准支持
+- Cromite —— KCromite 主要基础项目
+- Kromite —— 社区分支参考与优化
+
+
+## 项目关系
+
+Chromium  
+↓  
+Cromite  
+↓  
+Kromite  
+↓  
+KCromite
+
+
+## 项目贡献关系
+
+<table>
+<tr>
+
+<td width="120px" align="center">
+
+<img src="https://github.com/uazo.png" width="80px">
+
+<br>
+
+<b>uazo</b>
+
+</td>
+
+<td>
+
+<b>Cromite</b>
+
+<br>
+
+项目开发与维护
+
+</td>
+
+</tr>
+
+
+<tr>
+
+<td width="120px" align="center">
+
+<img src="【https://avatars.githubusercontent.com/u/270187090?v=4】" width="80px">
+
+<br>
+
+<b>【askanen】</b>
+
+</td>
+
+<td>
+
+<b>Kromite</b>
+
+<br>
+
+社区分支维护
+
+</td>
+
+</tr>
+
+
+<tr>
+
+<td width="120px" align="center">
+
+<img src="【https://avatars.githubusercontent.com/u/85106891?s=400&u=173b0acb61e6b9cd989267857dce50fb685671cc&v=4】" width="80px">
+
+<br>
+
+<b>【OSNewbie】</b>
+
+</td>
+
+<td>
+
+<b>KCromite</b>
+
+<br>
+
+中文汉化、本地化维护
+
+</td>
+
+</tr>
+
+</table>
+
+
+## KCromite 主要贡献
+
+- 简体中文翻译
+- 界面本地化
+- 设置内容优化
+- 中文体验调整
+- APK 资源整理
+- 版本整理发布
+
+
+## Contributors
+
+感谢所有参与 KCromite 项目维护的贡献者。
+<a href="https://github.com/OSNewbie/KCromite">
+<img src="https://contrib.rocks/image?repo=【OSNewbie/KCromite】">
 </a>
 
-# Cromite 安卓版（64 位 ARMv8）
 
-Cromite 是基于 Chromium 和 Bromite 开发的开源浏览器，内置广告拦截，并注重隐私保护。
+## 开源许可证
 
-## 官方版本
+KCromite 使用 GNU General Public License v3.0（GPL-3.0）许可证。
 
-适用于 Android 10 及以上的 64 位 ARMv8 设备（arm64-v8a）。
+本项目包含以下第三方开源组件：
 
-- [下载官方 arm64 APK](https://github.com/uazo/cromite/releases/latest/download/arm64_ChromePublic.apk)
-- [查看 GitHub 官方发布页](https://github.com/uazo/cromite/releases/latest)
+- Chromium：BSD-3-Clause License
+- Cromite：GPL-3.0 License
+- Kromite：遵循上游许可证
 
-首次启动时，Cromite 会询问是否启用自动更新。启用后会收到新版通知，并可直接安装更新。
 
-## 中文版本（汉化版）
+## 致谢
 
-> 基于官方仓库汉化的中文版本
- 个别部分无法汉化，比如开发选项或者配置代理功能
-- 版本号：`v153.0.8010.37`
-- 下载发布页：  https://github.com/OSNewbie/cromite/releases
-  
-- 支持的最低 Android 版本：`Android 10`
-- 更新方式：`同步上游安装包更新`
-- 更新说明：`看发布页`
+感谢 Chromium、Cromite、Kromite 以及所有开源社区贡献者。
 
-## 隐私提示
 
-Cromite 提供反指纹追踪等隐私保护功能，但这些措施并不全面。项目作者明确表示，不应把它视为记者或生活在自由受到限制地区人士的可靠保护工具；这类场景可考虑 [Tor Browser](https://www.torproject.org/download/)，优先使用桌面版。
+## 项目信息
 
-浏览器可能存在漏洞，改变浏览器行为也可能带来风险。详细信息见[隐私政策](https://github.com/uazo/cromite/blob/master/docs/PRIVACY_POLICY.md)和[功能说明](https://github.com/uazo/cromite/blob/master/docs/FEATURES.md)。
+项目名称：
+KCromite
 
-## 许可证
+项目地址：
+【https://github.com/OSNewbie/KCromite】
 
-Cromite 根据 [GNU GPL v3](https://github.com/uazo/cromite/blob/master/LICENSE) 发布。不同补丁可能采用各自的许可证，具体以补丁说明为准。
+当前版本：
+【具体看上游更新，然后等发版】
+
+许可证：
+GPL-3.0
