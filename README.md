@@ -1,22 +1,19 @@
 # KCromite
 
-基于 Cromite 的中文本地化版本。
+基于 Cromite 项目关系维护的中文本地化版本。目前发布的汉化包仅面向 Android，并以 Kromite Android 安装包为基础进行资源修改。
 
 <p align="center">
   <img src="https://github.com/OSNewbie.png?size=80" width="80" height="80" alt="OSNewbie 的 GitHub 头像">
-  <br><strong>OSNewbie</strong> · KCromite 项目维护者
+  <br><strong>OSNewbie</strong> · Android 版第三方汉化维护者
 </p>
 
-KCromite 使用 Chromium 内核，并以 Cromite 作为直接基础项目，在保留上游功能的基础上，进行简体中文汉化和本地化维护。
+## 第三方维护与版本说明
 
-## 技术来源
+KCromite Android 汉化版由个人使用 MT 管理器制作，属于第三方维护版本，并非 Kromite 官方发布。维护者 OSNewbie 仅负责 Android 版中文界面汉化与二次分发。
 
-感谢以下开源项目提供技术基础：
+目前只修改系统及语言资源文件 `resources.arsc`，不修改浏览器内核。安装包使用个人密钥按 APK 签名方案 v1–v3 重新签名，并通过 MT 管理器 APK 共存功能改为独立包名，可与官方版并存，无需卸载官方版。后续发布时会提供 SHA-256 校验值，供下载后核对文件完整性。
 
-- [Chromium](https://www.chromium.org/) —— 提供浏览器核心内核和 Web 标准支持
-- [Bromite](https://github.com/bromite/bromite) —— Cromite 的早期上游项目
-- [Cromite](https://github.com/uazo/cromite) —— KCromite 直接 fork 的主要基础项目
-- [Kromite](https://github.com/askanen/kromite) —— 基于 Cromite 的独立社区分支，作为社区参考
+目前不提供 PC 版汉化。PC 版尚未找到合适的图形化汉化工具和可行流程；相关问题已询问上游作者，目前还没有收到可供参考的回复。
 
 ## 项目关系
 
@@ -25,37 +22,10 @@ Chromium
 └─ Bromite（csagan5）
    └─ Cromite（uazo）
       ├─ Kromite（askanen，独立社区分支）
-      └─ KCromite（OSNewbie，简体中文本地化分支）
+      └─ KCromite（OSNewbie，Android 版第三方中文维护）
 ```
 
-**关系说明：**KCromite 在 GitHub 上直接 fork 自 `uazo/cromite`。Kromite 也基于 Cromite，但它与 KCromite 是两条独立的社区分支，并非 KCromite 的直接上游。
-
-## 项目贡献关系
-
-| 头像 | 人员 | 项目 | 职责 |
-| --- | --- | --- | --- |
-| ![uazo](https://github.com/uazo.png?size=80) | [uazo](https://github.com/uazo) | [Cromite](https://github.com/uazo/cromite) | 上游项目开发与维护；KCromite 的直接上游 |
-| ![askanen](https://github.com/askanen.png?size=80) | [askanen](https://github.com/askanen) | [Kromite](https://github.com/askanen/kromite) | 独立社区分支维护 |
-| ![OSNewbie](https://github.com/OSNewbie.png?size=80) | [OSNewbie](https://github.com/OSNewbie) | [KCromite](https://github.com/OSNewbie/KCromite) | 项目维护、简体中文汉化与本地化 |
-
-## KCromite 主要贡献
-
-- 简体中文翻译
-- 界面本地化
-- 设置内容优化
-- 中文体验调整
-- APK 资源整理
-- 版本整理与发布
-
-## Contributors
-
-以下列出三个项目的主要维护者与职责，不替代 GitHub 自动生成的提交记录。
-
-| 头像 | 维护者 | 项目 | 负责内容 |
-| --- | --- | --- | --- |
-| ![uazo](https://github.com/uazo.png?size=80) | [uazo](https://github.com/uazo) | [Cromite](https://github.com/uazo/cromite) | Cromite 上游项目维护 |
-| ![askanen](https://github.com/askanen.png?size=80) | [askanen](https://github.com/askanen) | [Kromite](https://github.com/askanen/kromite) | Kromite 社区分支维护 |
-| ![OSNewbie](https://github.com/OSNewbie.png?size=80) | [OSNewbie](https://github.com/OSNewbie) | [KCromite](https://github.com/OSNewbie/KCromite) | KCromite 简体中文汉化与本地化维护 |
+**关系说明：**KCromite 的 GitHub 仓库直接 fork 自 `uazo/cromite`。Kromite 也基于 Cromite，但它与 KCromite 是两条独立的社区分支，并非 KCromite 仓库的直接上游。当前汉化 APK 则是以已安装的 Kromite Android 版为基础进行资源修改。
 
 ## 开源许可证
 
@@ -69,5 +39,15 @@ KCromite 仓库标注为 GNU General Public License v3.0（GPL-3.0）。分发�
 
 - 项目名称：KCromite
 - 项目地址：[https://github.com/OSNewbie/KCromite](https://github.com/OSNewbie/KCromite)
-- 当前版本：请查看 [Releases](https://github.com/OSNewbie/KCromite/releases)，每次发布说明中注明对应的 Cromite/Chromium 版本
+- 当前版本：请查看 [Releases](https://github.com/OSNewbie/KCromite/releases)，每次发布说明中注明对应的 Kromite/Chromium 版本
 - 许可证：GPL-3.0
+
+## 项目来源与维护支持
+
+| 项目 | 维护者 | 提供的基础或支持 |
+| --- | --- | --- |
+| [Chromium](https://www.chromium.org/) | Chromium 项目社区 | 提供浏览器核心内核和 Web 标准支持。 |
+| [Bromite](https://github.com/bromite/bromite) | csagan5 | Cromite 的早期上游项目，为其提供历史技术来源；不是 KCromite 的直接上游。 |
+| [Cromite](https://github.com/uazo/cromite) | ![uazo](https://github.com/uazo.png?size=64) [uazo](https://github.com/uazo) | KCromite GitHub 仓库直接 fork 的基础项目，提供主要浏览器代码、隐私保护和安全优化。 |
+| [Kromite](https://github.com/askanen/kromite) | ![askanen](https://github.com/askanen.png?size=64) [askanen](https://github.com/askanen) | 基于 Cromite 的独立社区分支；当前 Android 汉化包以其 Android 安装包为基础。 |
+| [KCromite Android 汉化版](https://github.com/OSNewbie/KCromite) | ![OSNewbie](https://github.com/OSNewbie.png?size=64) [OSNewbie](https://github.com/OSNewbie) | 第三方维护者；仅负责 Android 版中文界面汉化与二次分发，不负责 PC 版汉化。 |
